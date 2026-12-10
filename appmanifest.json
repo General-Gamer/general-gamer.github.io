@@ -1,6 +1,6 @@
 {
-	"name": "Nieuw project",
-	"short_name": "Nieuw project",
+	"name": "Game",
+	"short_name": "Game",
 	"description": "",
 	"start_url": "index.html",
 	"display": "fullscreen",
